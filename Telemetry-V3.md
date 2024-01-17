@@ -679,7 +679,8 @@ QUESTION = {
   "edata": {
     "props": [""], // Updated properties
     "state": "", // Optional. Current state
-    "prevstate": "" // Optional. Previous state
+    "prevstate": "", // Optional. Previous state
+    "duration":  // Optional. Time for state transition
   }
 }
 ```
